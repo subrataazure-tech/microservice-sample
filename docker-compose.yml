@@ -17,7 +17,7 @@ services:
       
       # FIXED SETTINGS
       KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092
-      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://host.docker.internal:9092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
       
       KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
     depends_on:
